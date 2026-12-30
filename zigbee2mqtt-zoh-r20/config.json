@@ -1,6 +1,6 @@
 {
   "name": "Zigbee2MQTT (ZoH R20 patch)",
-  "version": "2.14.4-1-r20.1",
+  "version": "2.14.4-1-r20.2",
   "slug": "zigbee2mqtt_zoh_r20",
   "description": "Official Zigbee2MQTT add-on with zigbee-on-host advertising stack compliance revision 20 instead of 22 (workaround for Nerivec/zigbee-on-host#137)",
   "breaking_versions": [
